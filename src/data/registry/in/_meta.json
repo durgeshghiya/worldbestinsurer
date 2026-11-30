@@ -3,14 +3,14 @@
   "jurisdiction": "in",
   "lastRun": {
     "ingest": {
-      "at": "2026-09-19T22:19:31.600Z",
-      "ok": true,
-      "summary": "3 accepted, 2 unchanged, 0 held, 0 rejected, 0 documents"
+      "at": "2026-11-30T14:45:07.830Z",
+      "ok": false,
+      "summary": "0 accepted, 44 unchanged, 3 held, 31 rejected, 10 documents"
     },
     "check-documents": {
-      "at": "2026-09-16T09:13:41.697Z",
-      "ok": true,
-      "summary": "22 ok, 0 changed, 0 unavailable"
+      "at": "2026-11-30T14:46:52.606Z",
+      "ok": false,
+      "summary": "47 ok, 10 changed, 23 unavailable"
     },
     "check-sources": {
       "at": "2026-09-16T09:13:55.968Z",
